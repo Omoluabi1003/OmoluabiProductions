@@ -1,0 +1,14 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Lead / contact data — never commit prospect lists
+research/data/emergency_plumbing_smb_leads.csv
+**/*_leads.csv
+**/*_prospects.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
